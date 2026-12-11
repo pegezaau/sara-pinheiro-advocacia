@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Sara Pinheiro | Direito Civil e Família em Aveiro</title>
+<meta name="description" content="Dra. Sara Pinheiro, advogada em Aveiro. Direito Civil, Contratual e do Consumidor, Direitos Parentais e Direito da Família, RGPD e inovação social. Fale no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{--bordeaux:#6e2230;--bordeaux-d:#47121c;--bordeaux-dd:#2e0a11;--gold:#b08d3c;--gold-d:#8a6c2c;--gold-l:#f1e7d3;--cream:#faf7f1;--ivory:#fffdf9;--ink:#2b1d20;--mut:#6e5b5e;--line:#e9dcd8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12;color:var(--ink)}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--bordeaux)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--bordeaux)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--bordeaux-d);color:#fff;font-weight:700;font-size:16px;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--bordeaux-dd);transform:translateY(-2px)}
+.btn .wa-ic{width:20px;height:20px;flex:none}
+.micro{font-size:13px;color:var(--mut);margin-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{font-size:13px;font-weight:700;color:var(--bordeaux-d);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--bordeaux-d);border-bottom:1px solid rgba(255,255,255,.15)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:44px;width:44px;border-radius:12px}
+.brand b{font-family:'Fraunces',serif;font-size:19px;color:#f5efe6;display:block;line-height:1.1}
+.brand span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#e3c8b8;font-weight:700}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:var(--ivory);border-radius:10px;padding:9px 12px;font-size:15px;cursor:pointer;white-space:nowrap}
+nav{display:flex;gap:26px;font-weight:600;font-size:14px;color:#efe6e0}
+nav a:hover{color:#fff}
+.hd .btn{padding:12px 22px;font-size:14px;background:#fff;color:var(--bordeaux-d)}
+.hd .btn:hover{background:var(--gold-l)}
+/* hero */
+.hero{padding:64px 0 72px;background:linear-gradient(180deg,#f3e9e4 0%,var(--cream) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.4vw,54px);margin:14px 0 10px}
+.hero .sub{font-size:19px;font-weight:800;color:var(--ink);line-height:1.35}
+.hero p.lead{font-size:16px;color:var(--mut);margin-top:12px;max-width:560px}
+.hero .cta-row{margin-top:24px}
+.quote-tile{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px 32px;box-shadow:0 24px 60px rgba(71,18,28,.14)}
+.quote-tile .qmark{font-family:'Fraunces',serif;font-size:64px;line-height:.6;color:var(--bordeaux);display:block;margin-bottom:18px}
+.quote-tile blockquote{font-family:'Fraunces',serif;font-size:24px;line-height:1.35;font-style:italic;color:var(--ink)}
+.quote-tile .who{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.quote-tile .who b{color:var(--ink);font-size:15px}
+/* sections */
+section{padding:72px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);margin-top:12px}
+.sec-head p{color:var(--mut);margin-top:12px;font-size:16px}
+/* dor */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--gold-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.card .ic svg{width:24px;height:24px;stroke:var(--bordeaux);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{font-size:15px;color:var(--mut)}
+/* areas */
+.areas{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area-list{display:flex;flex-direction:column}
+.area{display:grid;grid-template-columns:64px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+.area:last-child{border-bottom:0}
+.area .num{font-family:'Fraunces',serif;font-size:30px;font-weight:700;color:var(--gold)}
+.area h3{font-size:22px;margin-bottom:6px}
+.area p{font-size:15px;color:var(--mut);max-width:720px}
+.area .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--bordeaux);background:var(--gold-l);border-radius:999px;padding:5px 12px}
+.note-box{margin-top:36px;background:var(--gold-l);border:1px solid #e3d3ae;border-radius:20px;padding:26px 30px}
+.note-box h3{font-size:20px;margin-bottom:6px}
+.note-box p{font-size:15px;color:var(--mut)}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.arch{border-radius:260px 260px 24px 24px;overflow:hidden;box-shadow:0 24px 60px rgba(71,18,28,.2);border:6px solid #fff}
+.arch img{width:100%;height:640px;object-fit:cover;object-position:center 20%}
+.sobre-panel{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 28px}
+.sobre-panel b{font-size:17px}
+.sobre-panel p{font-size:14px;color:var(--mut);margin-top:6px}
+.sobre-text p{color:var(--mut);font-size:16px;margin-top:14px}
+.sobre-text p b{color:var(--ink)}
+/* diferenciais */
+.diffs{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.diff{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.diff .ic{width:48px;height:48px;border-radius:14px;background:var(--gold-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.diff .ic svg{width:24px;height:24px;stroke:var(--bordeaux);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.diff h3{font-size:19px;margin-bottom:8px}
+.diff p{font-size:15px;color:var(--mut)}
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.step .n{font-family:'Fraunces',serif;font-size:30px;font-weight:700;color:var(--gold)}
+.step h3{font-size:19px;margin:10px 0 8px}
+.step p{font-size:15px;color:var(--mut)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;background:none;border:0;padding:20px 24px;font:inherit;font-size:16px;font-weight:700;color:var(--ink);text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-q .plus{font-size:24px;font-weight:400;color:var(--bordeaux);flex:none;transition:.25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 24px 20px;font-size:15px;color:var(--mut)}
+/* contactos */
+.contactos{background:var(--bordeaux-d);color:#f5efe6}
+.contactos h2{color:#fff}
+.contactos .sec-head p{color:#d8c4c0}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.c-item{margin-bottom:20px}
+.c-item b{display:block;color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.c-item span,.c-item a{font-size:16px;color:#f5efe6}
+form{background:#fff;border-radius:20px;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.25);color:var(--ink)}
+form h3{font-size:24px;margin-bottom:8px}
+form p{color:var(--mut);font-size:15px;margin-bottom:20px}
+form label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:14px 0 6px}
+form input,form select{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:15px;color:var(--ink);background:var(--cream)}
+form .btn{width:100%;justify-content:center;margin-top:20px}
+/* cta final */
+.cta-final{text-align:center;padding:80px 0}
+.cta-final h2{font-size:clamp(30px,4vw,44px);max-width:720px;margin:14px auto 12px}
+.cta-final p{color:var(--mut);max-width:560px;margin:0 auto 28px;font-size:16px}
+/* footer */
+footer{background:var(--bordeaux-dd);color:#c9a9ae;padding:44px 0 30px}
+.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot-brand img{height:44px;width:44px;border-radius:12px;margin-bottom:12px}
+.foot-brand b{font-family:'Fraunces',serif;font-size:19px;color:#f5efe6;display:block}
+.ft-grid p{font-size:14px;margin-top:6px}
+.ft-grid a:hover{color:#fff}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:22px;font-size:13px;text-align:center}
+/* whatsapp float */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+  nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bordeaux-d);flex-direction:column;padding:18px 24px;gap:14px;border-top:1px solid rgba(255,255,255,.15)}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .hero-grid,.sobre-grid,.ct-grid{grid-template-columns:1fr;gap:36px}
+  .cards,.diffs,.steps{grid-template-columns:1fr}
+  .area{grid-template-columns:44px 1fr;gap:16px}
+  .arch img{height:480px}
+  .ft-grid{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+@media(max-width:480px){
+  .arch img{height:400px}
+  .hero{padding:44px 0 56px}
+  .hd .btn{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <div class="brand">
+      <img src="favicon.svg" alt="Monograma SP, Sara Pinheiro">
+      <div><b>Sara Pinheiro</b><span>Advocacia em Aveiro</span></div>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button">Menu</button>
+    <nav id="mainNav">
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Perguntas</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="btn" href="https://wa.me/351915463513?text=Ol%C3%A1%2C%20Dra.%20Sara%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20um%20assunto%20jur%C3%ADdico." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Advocacia em Aveiro</span>
+      <h1>O direito explicado com <em>clareza</em>, do seu lado.</h1>
+      <p class="sub">Direito Civil, Contratual e do Consumidor, Direitos Parentais e RGPD, com acompanhamento próximo em Aveiro.</p>
+      <p class="lead">Advogada em início de carreira solo, admitida na Ordem dos Advogados em setembro de 2025. Cada caso é acompanhado com atenção, do primeiro contacto à resolução.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/351915463513?text=Ol%C3%A1%2C%20Dra.%20Sara%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20um%20assunto%20jur%C3%ADdico." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Falar no WhatsApp</span></a>
+        <p class="micro">Mensagem pronta, só enviar. Resposta direta da advogada.</p>
+      </div>
+      <div class="pills">
+        <span class="pill">Aveiro</span>
+        <span class="pill">Civil · Família · RGPD</span>
+        <span class="pill">Oradora no Aveiro Impact Hub</span>
+        <span class="pill">Podcast Fora do Escritório</span>
+      </div>
+    </div>
+    <div class="quote-tile">
+      <span class="qmark">&ldquo;</span>
+      <blockquote>Conhecimento dá-nos liberdade de escolha!</blockquote>
+      <div class="who"><b>Dra. Sara Pinheiro</b><br>Advogada em Aveiro</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Quando procurar</span>
+      <h2>Há questões que não podem ficar <em>por resolver</em>.</h2>
+      <p>Quando o assunto é jurídico, a dúvida custa mais do que a pergunta. Estes são os momentos em que vale a pena falar com uma advogada.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div>
+        <h3>Um contrato que não se percebe</h3>
+        <p>Assinou, ou vai assinar, e não sabe ao certo o que está a aceitar. Um olhar jurídico antes evita surpresas depois.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Uma questão de família sem resposta</h3>
+        <p>Divórcio, guarda, pensão: decisões que mexem com a vida toda e pedem clareza sobre direitos e deveres.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Dados pessoais sem regras claras</h3>
+        <p>O seu negócio trata dados de clientes e não sabe o que o RGPD exige. A prevenção custa sempre menos do que a multa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>O que posso fazer <em>por si</em>.</h2>
+      <p>Cinco áreas, um só compromisso: explicar cada passo com clareza e acompanhar o caso até à resolução.</p>
+    </div>
+    <div class="area-list">
+      <div class="area">
+        <span class="num">01</span>
+        <div>
+          <h3>Direito Civil</h3>
+          <p>Questões do dia a dia com impacto jurídico: responsabilidade, indemnizações, conflitos entre particulares e tudo o que o Código Civil regula.</p>
+          <span class="tag">Contratos e conflitos</span>
+        </div>
+      </div>
+      <div class="area">
+        <span class="num">02</span>
+        <div>
+          <h3>Direito Contratual e do Consumidor</h3>
+          <p>Contratos revistos antes de assinar, cláusulas abusivas, garantias e direitos do consumidor quando o produto ou o serviço falha.</p>
+          <span class="tag">Antes de assinar</span>
+        </div>
+      </div>
+      <div class="area">
+        <span class="num">03</span>
+        <div>
+          <h3>Direitos Parentais e Direito da Família</h3>
+          <p>Divórcio, guarda, pensão de alimentos e partilha, com atenção às crianças e à vida que continua depois da decisão.</p>
+          <span class="tag">Família primeiro</span>
+        </div>
+      </div>
+      <div class="area">
+        <span class="num">04</span>
+        <div>
+          <h3>RGPD e proteção de dados</h3>
+          <p>Regulamento Geral sobre a Proteção de Dados: o que a sua empresa ou projeto precisa de cumprir para tratar dados pessoais em segurança.</p>
+          <span class="tag">Prevenção, não multa</span>
+        </div>
+      </div>
+      <div class="area">
+        <span class="num">05</span>
+        <div>
+          <h3>Responsabilidade jurídica na inovação social</h3>
+          <p>Acompanhamento jurídico de projetos e organizações com impacto social, para inovar com segurança e dentro das regras.</p>
+          <span class="tag">Projetos com impacto</span>
+        </div>
+      </div>
+    </div>
+    <div class="note-box">
+      <h3>Em início de carreira, com tempo para cada caso.</h3>
+      <p>A Dra. Sara Pinheiro foi admitida na Ordem dos Advogados em setembro de 2025 e está a construir a sua prática solo em Aveiro. É oradora no Aveiro Impact Hub, onde falou sobre RGPD, e convidada do podcast jurídico Fora do Escritório.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div>
+      <div class="arch">
+        <img src="foto-sara.svg" alt="Dra. Sara Pinheiro, advogada em Aveiro">
+      </div>
+      <div class="sobre-panel">
+        <b>Dra. Sara Pinheiro</b>
+        <p>Advogada em Aveiro · Admitida na Ordem dos Advogados em setembro de 2025</p>
+      </div>
+    </div>
+    <div class="sobre-text">
+      <span class="eyebrow">Sobre a advogada</span>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);margin-top:12px">Uma advogada que explica <em>antes de agir</em>.</h2>
+      <p><b>Sara Rodrigues Pinheiro</b> é advogada em Aveiro. Admitida na Ordem dos Advogados em setembro de 2025, está a construir a sua prática em nome próprio, com foco no Direito Civil, no Direito da Família e no RGPD.</p>
+      <p>Acredita que o primeiro passo de qualquer caso é perceber: o que está em causa, o que a lei diz e qual é o caminho mais sensato. É essa clareza que procura dar a cada pessoa que a contacta.</p>
+      <p>Partilha conhecimento para além do escritório: foi oradora no <b>Aveiro Impact Hub</b>, numa palestra sobre RGPD, e é convidada do podcast jurídico <b>Fora do Escritório</b>.</p>
+      <p class="serif" style="font-size:20px;font-style:italic;color:var(--bordeaux);margin-top:22px">&ldquo;Conhecimento dá-nos liberdade de escolha!&rdquo;</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que escolher</span>
+      <h2>Quatro razões para falar <em>comigo</em>.</h2>
+    </div>
+    <div class="diffs">
+      <div class="diff">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Linguagem clara</h3>
+        <p>Cada passo explicado sem juridiquês. Percebe o que está a acontecer no seu caso e o que vem a seguir.</p>
+      </div>
+      <div class="diff">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9C.9 8.9 2.6 5 5.8 5c2 0 3.4 1.1 4.2 2.3h4c.8-1.2 2.2-2.3 4.2-2.3 3.2 0 4.9 3.9 3.3 7-2.5 4.5-9.5 9-9.5 9z" transform="scale(0.92) translate(1,1)"/></svg></div>
+        <h3>Acompanhamento próximo</h3>
+        <p>Prática solo em Aveiro: quem fala consigo é quem acompanha o caso, do primeiro contacto à resolução.</p>
+      </div>
+      <div class="diff">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>RGPD e inovação social</h3>
+        <p>Área de especialização e tema da sua palestra no Aveiro Impact Hub: proteção de dados e projetos com impacto.</p>
+      </div>
+      <div class="diff">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Tempo e atenção para cada caso</h3>
+        <p>Em início de carreira, com agenda e atenção dedicadas a cada cliente. Nada de respostas apressadas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Três passos, <em>sem complicações</em>.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h3>Fale no WhatsApp</h3>
+        <p>Conte o seu caso e o assunto, com a mensagem já pronta. Não precisa de saber os termos jurídicos.</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h3>Primeira conversa</h3>
+        <p>Percebemos juntos o que está em causa, o que a lei diz e qual é o caminho mais sensato para si.</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h3>Acompanhamento claro</h3>
+        <p>Cada passo explicado com clareza até à resolução, com a cliente ou o cliente sempre informado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Dúvidas <em>frequentes</em>.</h2>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">Preciso sempre de advogado para resolver o meu caso?<span class="plus">+</span></button>
+      <div class="faq-a"><p>Nem todos os processos exigem advogado. Mas sem orientação jurídica, um erro técnico pode custar o processo, mesmo quando se tem razão. Fale no WhatsApp e perceba o que se aplica ao seu caso.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">Como funciona a primeira conversa?<span class="plus">+</span></button>
+      <div class="faq-a"><p>Conta o seu caso no WhatsApp e marcamos uma conversa. Nessa conversa percebemos o que está em causa, o que a lei diz e quais são os próximos passos.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">Onde fica o escritório?<span class="plus">+</span></button>
+      <div class="faq-a"><p>Na Av. Dr. Lourenço Peixinho 6, 3.º andar, Sala 10, em Aveiro. Para questões de RGPD e inovação social, fale no WhatsApp e confirme a melhor forma de acompanhamento.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">O que é o RGPD e quando preciso dele?<span class="plus">+</span></button>
+      <div class="faq-a"><p>O RGPD é o Regulamento Geral sobre a Proteção de Dados. Se a sua empresa ou projeto trata dados pessoais de clientes, precisa de cumprir as regras. A prevenção custa sempre menos do que a multa.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">Quanto custa o acompanhamento?<span class="plus">+</span></button>
+      <div class="faq-a"><p>Os honorários dependem do caso. Fale no WhatsApp, conte o assunto e peça uma proposta, sem compromisso.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contactos" id="contactos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" style="color:var(--gold)">Contactos</span>
+      <h2>Fale com a advogada.</h2>
+      <p>Conte o assunto e marque uma conversa, sem compromisso e sem formulários complicados.</p>
+    </div>
+    <div class="ct-grid">
+      <div>
+        <div class="c-item"><b>Telemóvel</b><span><a href="https://wa.me/351915463513" target="_blank" rel="noopener">+351 915 463 513</a></span></div>
+        <div class="c-item"><b>Instagram</b><span><a href="https://www.instagram.com/sara.pinheiro.advogada" target="_blank" rel="noopener">@sara.pinheiro.advogada</a></span></div>
+        <div class="c-item"><b>Morada</b><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Dr.+Louren%C3%A7o+Peixinho+6%2C+Aveiro" target="_blank" rel="noopener">Av. Dr. Lourenço Peixinho 6, 3.º andar, Sala 10, Aveiro</a></span></div>
+        <div class="c-item"><b>Atendimento</b><span>Presencial em Aveiro</span></div>
+      </div>
+      <form id="waForm">
+        <h3>Marcar uma conversa</h3>
+        <p>Preencha e a mensagem chega pronta no WhatsApp da advogada, com as informações organizadas.</p>
+        <label for="fNome">O seu nome</label>
+        <input id="fNome" type="text" placeholder="O seu nome" required>
+        <label for="fAssunto">Assunto</label>
+        <select id="fAssunto">
+          <option>Direito Civil</option>
+          <option>Direito Contratual e do Consumidor</option>
+          <option>Direitos Parentais e Família</option>
+          <option>RGPD e proteção de dados</option>
+          <option>Inovação social</option>
+          <option>Outro assunto</option>
+        </select>
+        <button class="btn" type="submit"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Enviar no WhatsApp</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <span class="eyebrow">Comece agora</span>
+    <h2>O seu caso merece <em>clareza</em>.</h2>
+    <p>Fale no WhatsApp, conte o assunto e marque uma conversa. É sem custo e sem compromisso.</p>
+    <a class="btn" href="https://wa.me/351915463513?text=Ol%C3%A1%2C%20Dra.%20Sara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Falar no WhatsApp</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap ft-grid">
+    <div class="foot-brand">
+      <img src="favicon.svg" alt="Monograma SP, Sara Pinheiro">
+      <b>Sara Pinheiro</b>
+      <p style="margin-top:8px">Advogada em Aveiro. Direito Civil, Contratual e do Consumidor, Direitos Parentais e Direito da Família, RGPD e inovação social.</p>
+    </div>
+    <div>
+      <b style="color:#f5efe6">Navegação</b>
+      <p style="margin-top:10px"><a href="#areas">Áreas</a></p>
+      <p><a href="#sobre">Sobre</a></p>
+      <p><a href="#como-funciona">Como funciona</a></p>
+      <p><a href="#faq">Perguntas</a></p>
+    </div>
+    <div>
+      <b style="color:#f5efe6">Contactos</b>
+      <p style="margin-top:10px"><a href="https://wa.me/351915463513" target="_blank" rel="noopener">+351 915 463 513</a></p>
+      <p><a href="https://www.instagram.com/sara.pinheiro.advogada" target="_blank" rel="noopener">@sara.pinheiro.advogada</a></p>
+      <p>Av. Dr. Lourenço Peixinho 6, 3.º andar, Sala 10, Aveiro</p>
+    </div>
+  </div>
+  <div class="wrap ft-bottom">© 2026 Sara Pinheiro, Advogada, Aveiro. Site de demonstração.</div>
+</footer>
+<a class="wa-float" href="https://wa.me/351915463513?text=Ol%C3%A1%2C%20Dra.%20Sara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg></a>
+<script>
+document.getElementById('menuBtn').addEventListener('click', function(){document.getElementById('mainNav').classList.toggle('open');});
+document.querySelectorAll('#mainNav a').forEach(function(a){a.addEventListener('click', function(){document.getElementById('mainNav').classList.remove('open');});});
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click', function(){var item = btn.parentElement; var ans = item.querySelector('.faq-a'); var open = item.classList.toggle('open'); ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';});});
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('fNome').value.trim();
+  var assunto = document.getElementById('fAssunto').value;
+  var texto = 'Olá, Dra. Sara, tudo bem? O meu nome é ' + nome + '. Assunto: ' + assunto + '. Gostaria de marcar uma conversa.';
+  window.open('https://wa.me/351915463513?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+</body>
+</html>
